@@ -1,0 +1,11 @@
+{
+  "name": "packetpath",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bite-sized networking lessons with diagrams, quizzes and tools. Static site, no build step.",
+  "scripts": {
+    "dev": "npx --yes serve . -l 5173",
+    "test": "node tests/run.mjs"
+  },
+  "type": "module"
+}

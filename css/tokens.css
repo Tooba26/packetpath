@@ -1,0 +1,86 @@
+/* ==========================================================
+   Design tokens — "schematic paper" theme
+   Warm paper, ink lines, a signal-orange accent, patch-cable
+   colours for secondary meaning. Change the look here only.
+   ========================================================== */
+:root {
+  /* Type */
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --fs-2xl: clamp(2rem, 1.4rem + 2.6vw, 3.25rem);
+  --fs-hero: clamp(2.5rem, 1.5rem + 4vw, 4.6rem);
+
+  /* Spacing (4px base) */
+  --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem;
+  --s-5: 1.5rem;  --s-6: 2rem;   --s-7: 3rem;    --s-8: 4.5rem; --s-9: 6rem;
+
+  --radius-sm: 6px;
+  --radius: 12px;
+  --radius-lg: 20px;
+
+  --wrap: 1160px;
+  --ease-out: cubic-bezier(.2, .8, .2, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --dur: 240ms;
+
+  /* Cable colours (same in both themes; tuned for contrast) */
+  --signal: #ff5a1f;    /* orange — primary accent / active */
+  --cable-green: #1f8a5b;
+  --cable-blue: #2b59c3;
+  --cable-yellow: #e8b400;
+  --cable-red: #d6343c;
+  --cable-violet: #7b4bd1;
+}
+
+:root,
+[data-theme="light"] {
+  --bg: #f3efe6;
+  --bg-elev: #fbf9f4;
+  --bg-sunk: #ebe5d8;
+  --ink: #1b1a16;
+  --ink-2: #3d3a33;
+  --muted: #6e695e;
+  --line: #d8d0bf;
+  --line-strong: #1b1a16;
+  --grid: rgba(27, 26, 22, 0.06);
+  --signal-ink: #b83a0b;        /* accessible orange for text */
+  --signal-soft: #ffe2d4;
+  --ok: #1f8a5b;
+  --ok-soft: #d8efe3;
+  --bad: #c22d35;
+  --bad-soft: #f8dcdc;
+  --shadow: 0 1px 0 var(--line-strong);
+  --shadow-pop: 4px 4px 0 var(--line-strong);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #121310;
+  --bg-elev: #1b1c18;
+  --bg-sunk: #0c0d0b;
+  --ink: #ece7da;
+  --ink-2: #c9c3b4;
+  --muted: #9a9485;
+  --line: #34352f;
+  --line-strong: #ece7da;
+  --grid: rgba(236, 231, 218, 0.05);
+  --signal-ink: #ff8752;
+  --signal-soft: #3a1f12;
+  --ok: #3fc489;
+  --ok-soft: #133224;
+  --bad: #ff6b72;
+  --bad-soft: #3a1618;
+  --shadow: 0 1px 0 var(--line);
+  --shadow-pop: 4px 4px 0 var(--signal);
+  --cable-blue: #6f95ff;
+  --cable-violet: #a47cf0;
+  --cable-green: #34b27a;
+  color-scheme: dark;
+}
